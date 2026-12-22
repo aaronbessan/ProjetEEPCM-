@@ -254,7 +254,7 @@ export default {
 .mission-value:hover {
   border-color: var(--clr-blue);
   box-shadow: var(--shadow-md);
-  transform: translateY(-4px);
+  transform: translateY(-2px);
 }
 
 .mission-value h4 {
@@ -271,7 +271,7 @@ export default {
 
 /* ── Stats band ── */
 .stats-band {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   margin: 4rem 1.5rem;
   border-radius: var(--radius-xl);
   overflow: hidden;
@@ -282,8 +282,7 @@ export default {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 20% 50%, rgba(232,56,79,0.15) 0%, transparent 50%),
-              radial-gradient(circle at 80% 50%, rgba(212,168,67,0.1) 0%, transparent 50%);
+
 }
 
 .stats-band__inner {
@@ -348,7 +347,7 @@ export default {
 }
 
 .meeting-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
   border-color: transparent;
 }
@@ -489,7 +488,7 @@ export default {
 }
 
 .ministry-preview-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
   border-color: transparent;
 }
@@ -508,7 +507,7 @@ export default {
 
 /* ── CTA section ── */
 .cta-section {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   margin: 4rem 1.5rem;
   border-radius: var(--radius-xl);
   position: relative;
@@ -519,9 +518,7 @@ export default {
 .cta-section__bg {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(circle at 15% 50%, rgba(232,56,79,0.2) 0%, transparent 50%),
-    radial-gradient(circle at 85% 50%, rgba(212,168,67,0.12) 0%, transparent 50%);
+
 }
 
 .cta-section__inner {
@@ -647,3 +644,7 @@ export default {
   }
 }
 </style>
+
+
+
+

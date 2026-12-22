@@ -197,7 +197,7 @@ export default {
 
 /* Carte visuelle bleue */
 .about-visual-card {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   border-radius: var(--radius-xl);
   padding: 3rem 2.5rem;
   color: white;
@@ -216,7 +216,7 @@ export default {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 80% 20%, rgba(232,56,79,0.2) 0%, transparent 50%);
+
 }
 
 .visual-emblem {
@@ -227,7 +227,7 @@ export default {
 .visual-emblem svg {
   width: 160px;
   height: 160px;
-  animation: float 10s ease-in-out infinite;
+
 }
 
 .about-visual-quote {
@@ -259,7 +259,7 @@ export default {
 
 /* ── Vision band ── */
 .vision-band {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   margin: 4rem 1.5rem;
   border-radius: var(--radius-xl);
   padding: 4rem 2.5rem;
@@ -271,8 +271,7 @@ export default {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 10% 50%, rgba(232,56,79,0.15) 0%, transparent 50%),
-              radial-gradient(circle at 90% 50%, rgba(212,168,67,0.1) 0%, transparent 50%);
+
 }
 
 .vision-band__inner {
@@ -302,7 +301,7 @@ export default {
 
 .vision-pillar:hover {
   background: rgba(255,255,255,0.14);
-  transform: translateY(-6px);
+  transform: translateY(-2px);
 }
 
 .vision-pillar__number {
@@ -350,7 +349,7 @@ export default {
 }
 
 .value-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
   border-color: transparent;
 }
@@ -374,7 +373,7 @@ export default {
   left: 0;
   right: 0;
   height: 3px;
-  background: var(--grad-blue);
+  background: var(--clr-blue);
   opacity: 0;
   transition: opacity var(--transition);
 }
@@ -433,7 +432,7 @@ export default {
 
 .timeline-item__content:hover {
   box-shadow: var(--shadow-md);
-  transform: translateY(-3px);
+  transform: translateY(-2px);
 }
 
 .timeline-year {
@@ -476,7 +475,7 @@ export default {
 
 /* ── CTA box ── */
 .about-cta-box {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   border-radius: var(--radius-xl);
   padding: 2.5rem 3rem;
   display: flex;
@@ -535,3 +534,7 @@ export default {
   .about-cta-box__actions { justify-content: center; }
 }
 </style>
+
+
+
+

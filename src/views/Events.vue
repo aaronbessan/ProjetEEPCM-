@@ -285,7 +285,7 @@ export default {
 }
 
 .featured-event__date {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   border-radius: var(--radius-lg);
   padding: 1.5rem 1rem;
   color: white;
@@ -392,7 +392,7 @@ export default {
 
 /* ── CTA bannière ── */
 .participate-banner {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   margin: 0 1.5rem 5rem;
   border-radius: var(--radius-xl);
   padding: 2.5rem 3rem;
@@ -471,3 +471,5 @@ export default {
   }
 }
 </style>
+
+

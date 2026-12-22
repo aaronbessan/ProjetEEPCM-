@@ -318,13 +318,13 @@ export default {
   left: 0;
   right: 0;
   height: 3px;
-  background: var(--grad-blue);
+  background: var(--clr-blue);
   opacity: 0;
   transition: opacity var(--transition);
 }
 
 .ministry-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
   border-color: transparent;
 }
@@ -423,7 +423,7 @@ export default {
 }
 
 .how-step:hover {
-  transform: translateY(-6px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
   border-color: transparent;
 }
@@ -487,7 +487,7 @@ export default {
 
 /* ── Témoignage ── */
 .testimony-box {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   border-radius: var(--radius-xl);
   padding: 3.5rem;
   text-align: center;
@@ -500,7 +500,7 @@ export default {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 50% 50%, rgba(212,168,67,0.1) 0%, transparent 60%);
+
 }
 
 .testimony-box__icon {
@@ -536,7 +536,7 @@ export default {
 
 /* ── CTA ── */
 .cta-ministries {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   margin: 0 1.5rem 5rem;
   border-radius: var(--radius-xl);
   position: relative;
@@ -548,7 +548,7 @@ export default {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 15% 50%, rgba(232,56,79,0.2) 0%, transparent 50%);
+
 }
 
 .cta-ministries__inner {
@@ -588,3 +588,7 @@ export default {
   .cta-ministries   { margin: 0 1rem 3rem; border-radius: var(--radius-lg); }
 }
 </style>
+
+
+
+

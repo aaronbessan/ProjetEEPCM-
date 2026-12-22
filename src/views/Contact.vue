@@ -324,7 +324,7 @@ export default {
 }
 
 .social-item:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-sm);
 }
 
@@ -411,3 +411,4 @@ export default {
   .social-row { flex-direction: column; }
 }
 </style>
+

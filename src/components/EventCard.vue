@@ -68,7 +68,7 @@ export default {
 }
 
 .event-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
   border-color: transparent;
 }
@@ -80,7 +80,7 @@ export default {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   border-radius: var(--radius-md);
   padding: 0.75rem 0.5rem;
   color: white;
@@ -205,3 +205,6 @@ export default {
   }
 }
 </style>
+
+
+

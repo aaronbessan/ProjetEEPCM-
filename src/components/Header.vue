@@ -132,16 +132,13 @@ export default {
   left: 0;
   right: 0;
   z-index: 1000;
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid transparent;
+  background: var(--clr-white);
+  border-bottom: 1px solid var(--clr-border);
   transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .header--scrolled {
-  background: rgba(255, 255, 255, 0.98);
-  border-bottom-color: var(--clr-border);
-  box-shadow: 0 2px 20px rgba(13, 27, 62, 0.08);
+  box-shadow: var(--shadow-sm);
 }
 
 .header__inner {
@@ -335,7 +332,7 @@ export default {
 }
 
 .dropdown-item:hover .dropdown-icon {
-  background: var(--grad-blue);
+  background: var(--clr-blue);
   color: white;
 }
 
@@ -364,7 +361,7 @@ export default {
   align-items: center;
   gap: 0.5rem;
   padding: 0.65rem 1.5rem;
-  background: var(--grad-red);
+  background: var(--clr-red);
   color: white;
   border-radius: var(--radius-pill);
   font-size: 0.88rem;
@@ -456,7 +453,7 @@ export default {
 }
 
 .mobile-menu .mobile-cta {
-  background: var(--grad-red);
+  background: var(--clr-red);
   color: white;
   text-align: center;
   margin-top: 0.5rem;
@@ -481,3 +478,4 @@ export default {
   .header__inner { gap: 1rem; }
 }
 </style>
+

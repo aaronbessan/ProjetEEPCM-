@@ -1,12 +1,5 @@
 <template>
   <footer class="footer">
-    <!-- Vague de transition -->
-    <div class="footer-wave" aria-hidden="true">
-      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#0D1B3E"/>
-      </svg>
-    </div>
-
     <div class="footer__inner">
       <div class="footer__grid">
 
@@ -149,23 +142,8 @@ export default {
 .footer {
   background: var(--clr-navy);
   color: rgba(255,255,255,0.82);
-  position: relative;
+  border-top: 4px solid var(--clr-red);
   margin-top: 5rem;
-}
-
-/* ── Vague ── */
-.footer-wave {
-  display: block;
-  width: 100%;
-  overflow: hidden;
-  line-height: 0;
-  margin-top: -1px;
-}
-
-.footer-wave svg {
-  display: block;
-  width: 100%;
-  height: 60px;
 }
 
 /* ── Inner ── */
@@ -284,7 +262,7 @@ export default {
   background: var(--clr-red);
   border-color: var(--clr-red);
   color: white;
-  transform: translateY(-4px);
+  transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(232,56,79,0.35);
 }
 
@@ -419,7 +397,7 @@ export default {
 .newsletter-wrap button {
   width: 44px;
   height: 44px;
-  background: var(--grad-red);
+  background: var(--clr-red);
   border: none;
   border-radius: var(--radius-md);
   color: white;
@@ -498,3 +476,5 @@ export default {
   }
 }
 </style>
+
+

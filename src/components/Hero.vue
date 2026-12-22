@@ -102,17 +102,6 @@ export default {
   overflow: hidden;
 }
 
-/* Légère texture géométrique en arrière-plan */
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image:
-    radial-gradient(circle at 90% 10%, rgba(198,40,40,0.06) 0%, transparent 50%),
-    radial-gradient(circle at 5% 80%,  rgba(30,95,191,0.05) 0%, transparent 50%);
-  pointer-events: none;
-}
-
 /* ── Layout deux colonnes ── */
 .hero__inner {
   position: relative;
@@ -245,13 +234,13 @@ export default {
   width: 100%;
   height: 100%;
   min-height: 320px;
-  background: linear-gradient(135deg, #f5ede8 0%, #e8dbd4 100%);
+  background: #F3F4F6;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1rem;
-  color: #c8a89a;
+  gap: 0.75rem;
+  color: #667085;
 }
 
 .hero__photo-placeholder i {
@@ -404,3 +393,5 @@ export default {
   }
 }
 </style>
+
+

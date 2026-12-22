@@ -305,7 +305,7 @@ export default {
 }
 
 .service-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
   border-color: transparent;
 }
@@ -362,7 +362,7 @@ export default {
 
 /* ── Find section ── */
 .find-section {
-  background: var(--grad-hero);
+  background: var(--clr-hero);
   margin: 4rem 1.5rem 5rem;
   border-radius: var(--radius-xl);
   overflow: hidden;
@@ -373,7 +373,7 @@ export default {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 10% 50%, rgba(232,56,79,0.15) 0%, transparent 50%);
+
 }
 
 .find-section__inner {
@@ -410,7 +410,7 @@ export default {
   position: relative;
   width: 220px;
   text-align: center;
-  animation: float 10s ease-in-out infinite;
+
 }
 
 .globe-visual svg { width: 200px; height: 200px; }
@@ -436,3 +436,7 @@ export default {
   .find-section__visual { display: flex; justify-content: center; }
 }
 </style>
+
+
+
+

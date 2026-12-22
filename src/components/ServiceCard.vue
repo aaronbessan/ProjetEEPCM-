@@ -1,7 +1,7 @@
 <template>
   <div class="service-card">
     <div class="service-icon">
-      <i class="fas fa-church"></i>
+      <i class="fa-solid fa-church"></i>
     </div>
     <div class="service-day">{{ service.jour }}</div>
     <div class="service-time">{{ service.heure }}</div>
@@ -23,49 +23,50 @@ export default {
 
 <style scoped>
 .service-card {
-  background: white;
-  border-radius: 20px;
-  padding: 2.5rem;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
-  transition: all 0.4s ease;
-  border: 2px solid transparent;
+  background: var(--clr-white);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
   text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition), box-shadow var(--transition);
 }
 
 .service-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 50px rgba(230, 57, 70, 0.15);
-  border-color: var(--primary-red);
+  border-color: var(--clr-red);
+  box-shadow: var(--shadow-md);
 }
 
 .service-icon {
-  width: 70px;
-  height: 70px;
-  background: linear-gradient(135deg, var(--primary-red), var(--accent-blue));
-  border-radius: 15px;
+  width: 60px;
+  height: 60px;
+  background: var(--clr-blue-light);
+  color: var(--clr-blue);
+  border-radius: var(--radius-md);
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 0 auto 1.5rem;
-  font-size: 2rem;
+  font-size: 1.5rem;
 }
 
 .service-day {
-  font-size: 1.8rem;
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
   font-weight: 700;
-  color: var(--primary-blue);
-  margin-bottom: 0.5rem;
+  color: var(--clr-navy);
+  margin-bottom: 0.4rem;
 }
 
 .service-time {
-  font-size: 1.2rem;
-  color: var(--gray);
+  font-size: 1rem;
+  color: var(--clr-gray-mid);
   margin-bottom: 0.5rem;
 }
 
 .service-type {
-  font-size: 1.1rem;
-  color: var(--primary-red);
-  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--clr-red);
+  font-weight: 700;
 }
 </style>
