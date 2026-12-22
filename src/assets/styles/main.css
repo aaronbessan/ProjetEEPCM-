@@ -1,0 +1,448 @@
+/* =============================================
+   EEPCM – Global Stylesheet
+   Inspiré de l'ergonomie de formations.auf.org
+   Identité propre à l'Église
+   ============================================= */
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* ── Palette principale – extraite du logo EEPCM ── */
+  /* Rouge logo : continents du globe              */
+  --clr-red:        #D42B2B;
+  --clr-red-dark:   #AA1E1E;
+  --clr-red-light:  #FEF0F0;
+  /* Bleu logo : lettrage "EEPCM"                  */
+  --clr-blue:       #2065C8;
+  --clr-blue-mid:   #3478D4;
+  --clr-blue-light: #EBF2FC;
+  /* Blanc logo : fond + pages de la Bible         */
+  --clr-white-logo: #FFFFFF;
+  /* Noir logo : contours globe + Bible            */
+  --clr-black-logo: #1A1A1A;
+
+  /* ── Neutres assortis ── */
+  --clr-navy:       #111827;   /* texte principal foncé          */
+  --clr-dark:       #1F2937;
+  --clr-charcoal:   #374151;
+  --clr-gray-mid:   #6B7280;
+  --clr-gray-soft:  #9CA3AF;
+  --clr-border:     #E5E7EB;
+  --clr-bg:         #F9FAFB;
+  --clr-white:      #FFFFFF;
+
+  /* ── Gradients ── */
+  /* Hero : rouge profond → rouge logo, cohérent avec le globe */
+  --grad-hero:    linear-gradient(145deg, #7A0E0E 0%, #D42B2B 50%, #AA1E1E 100%);
+  --grad-red:     linear-gradient(135deg, #D42B2B 0%, #AA1E1E 100%);
+  --grad-blue:    linear-gradient(135deg, #2065C8 0%, #3478D4 100%);
+  --grad-dark:    linear-gradient(145deg, #111827 0%, #1F3A6E 100%);
+  --grad-card:    linear-gradient(145deg, #FFFFFF 0%, #F9FAFB 100%);
+
+  /* ── Ombres ── */
+  --shadow-xs:  0 1px 4px rgba(17, 24, 39, 0.06);
+  --shadow-sm:  0 2px 10px rgba(17, 24, 39, 0.08);
+  --shadow-md:  0 6px 24px rgba(17, 24, 39, 0.12);
+  --shadow-lg:  0 16px 48px rgba(17, 24, 39, 0.16);
+  --shadow-xl:  0 24px 64px rgba(17, 24, 39, 0.20);
+  --shadow-red: 0 8px 28px rgba(212, 43, 43, 0.38);
+  --shadow-blue:0 8px 28px rgba(32, 101, 200, 0.32);
+
+  /* ── Typographie ── */
+  --font-body:    'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-heading: 'Playfair Display', Georgia, serif;
+
+  /* ── Rayons ── */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* ── Transitions ── */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition: 0.35s var(--ease);
+}
+
+/* ── Base ── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--clr-charcoal);
+  background: var(--clr-bg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ── Layout ── */
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section {
+  padding: 5rem 1.5rem;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* ── Titres de section ── */
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clr-red);
+  margin-bottom: 0.9rem;
+}
+
+.section-label::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background: var(--clr-red);
+  border-radius: 2px;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  color: var(--clr-navy);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.section-title.centered {
+  text-align: center;
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--clr-gray-mid);
+  line-height: 1.8;
+  max-width: 640px;
+}
+
+.section-subtitle.centered {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-header {
+  margin-bottom: 3.5rem;
+}
+
+.section-header.centered {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ── Boutons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 2.2rem;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition);
+  text-decoration: none;
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0);
+  transition: background var(--transition);
+}
+
+.btn:hover::after {
+  background: rgba(255,255,255,0.12);
+}
+
+.btn-primary {
+  background: var(--grad-red);
+  color: white;
+  box-shadow: var(--shadow-red);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 36px rgba(212, 43, 43, 0.45);
+}
+
+.btn-secondary {
+  background: rgba(255,255,255,0.14);
+  color: white;
+  border: 1.5px solid rgba(255,255,255,0.65);
+  backdrop-filter: blur(8px);
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: var(--clr-blue);
+  border-color: white;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--clr-blue);
+  border: 2px solid var(--clr-blue);
+}
+
+.btn-outline:hover {
+  background: var(--clr-blue);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-blue);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--clr-red);
+  border: 2px solid var(--clr-red);
+}
+
+.btn-ghost:hover {
+  background: var(--clr-red);
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* ── Cartes ── */
+.card {
+  background: var(--clr-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--clr-border);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: transparent;
+}
+
+/* ── Badges ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.badge-blue {
+  background: var(--clr-blue-light);
+  color: var(--clr-blue);
+}
+
+.badge-red {
+  background: var(--clr-red-light);
+  color: var(--clr-red);
+}
+
+.badge-white {
+  background: rgba(255,255,255,0.18);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* ── Page hero générique (réutilisé sur toutes les pages intérieures) ── */
+.page-hero {
+  background: var(--grad-hero);
+  padding: 9rem 1.5rem 5rem;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 50%, rgba(255,255,255,0.08) 0%, transparent 50%),
+    radial-gradient(circle at 85% 20%, rgba(32,101,200,0.2) 0%, transparent 45%);
+  pointer-events: none;
+}
+
+.page-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.page-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-pill);
+  padding: 0.5rem 1.3rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 1.5rem;
+}
+
+.page-hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.2rem;
+}
+
+.page-hero h1 em {
+  font-style: italic;
+  color: white;
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.page-hero p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  opacity: 0.88;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ── Divider décoratif ── */
+.wave-divider {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.wave-divider svg {
+  display: block;
+  width: 100%;
+  height: 60px;
+}
+
+/* ── Icône dans cercle ── */
+.icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.icon-box-sm { width: 44px; height: 44px; font-size: 1.1rem; border-radius: var(--radius-sm); }
+.icon-box-md { width: 60px; height: 60px; font-size: 1.5rem; }
+.icon-box-lg { width: 76px; height: 76px; font-size: 2rem; }
+.icon-box-xl { width: 96px; height: 96px; font-size: 2.4rem; border-radius: var(--radius-lg); }
+
+.icon-box-blue  { background: var(--grad-blue);  color: white; box-shadow: var(--shadow-blue); }
+.icon-box-red   { background: var(--grad-red);   color: white; box-shadow: var(--shadow-red); }
+.icon-box-gold  { background: var(--grad-blue);  color: white; }
+.icon-box-light { background: var(--clr-blue-light); color: var(--clr-blue); }
+
+/* ── Animations ── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-18px); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ── Helpers ── */
+.text-center { text-align: center; }
+.text-red    { color: var(--clr-red); }
+.text-blue   { color: var(--clr-blue); }
+.text-gold   { color: var(--clr-blue); }
+.text-muted  { color: var(--clr-gray-mid); }
+.mt-auto     { margin-top: auto; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--clr-bg); }
+::-webkit-scrollbar-thumb { background: var(--clr-blue-mid); border-radius: 3px; }
+
+/* ── Sélection ── */
+::selection {
+  background: var(--clr-red);
+  color: white;
+}
+
+/* ── Responsive helpers ── */
+@media (max-width: 768px) {
+  .section { padding: 3.5rem 1rem; }
+  .page-hero { padding: 8rem 1rem 3.5rem; }
+  .hide-mobile { display: none !important; }
+}
